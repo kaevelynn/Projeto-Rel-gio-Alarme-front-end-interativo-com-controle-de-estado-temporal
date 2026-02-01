@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Watch</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="relogio">
+        <div>
+            <span id="horas">00</span>
+            <span class ="tempo">Horas</span>
+        </div>
+
+        <div>
+            <span id="minutos">00</span>
+            <span class ="tempo">Minutos</span>
+        </div>
+
+        <div>
+            <span id="segundos">00</span>
+            <span class ="tempo">Segundos</span>
+        </div>
+    </div>
+
+    <div class="inputs">
+        <input type="number" id="minutosTimer" placeholder="Minutos">
+        <button id="startTimer">Iniciar cronômetro</button>
+        <div id="timerStatus"></div>
+        <button id="cancelarTimer">Cancelar cronômetro</button>
+    </div>
+    <div id="timerDisplay"></div>
+    <div id="blinkDot"></div>
+
+    <script src="assets/js/script.js" defer></script>
+</body>
+</html>

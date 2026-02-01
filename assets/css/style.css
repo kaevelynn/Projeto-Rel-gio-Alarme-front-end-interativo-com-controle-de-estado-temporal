@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+body {
+    height: 100vh; 
+    background: linear-gradient(rgb(4, 10, 27), #233d92, rgb(4, 10, 27));
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.relogio {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 200px;
+    width: 550px;
+    background: transparent;
+    box-shadow: 0px 8px 10px rgba(0, 0, 0, 0.5);
+}
+
+.relogio div {
+    height: 170px;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: aliceblue;
+    background-color: #121a35;
+    box-shadow: 5px 5px 15px black;
+    border-radius: 7px;
+    letter-spacing:  3px;
+}
+
+#horas, #minutos, #segundos {
+    font-weight: bolder;
+    font-size: 60px;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    background: transparent;
+    padding: 20px;
+    height: 100px;
+    width: 510px;
+    box-shadow: 5px 5px 15px #121a35;
+}
+
+.inputs button {
+    width: 200px;
+    padding: 8px 16px;
+    border-radius: 15px;
+    margin-top: 10px;
+    border-style: none;
+    cursor: pointer;
+    background: transparent;
+    color: rgb(140, 146, 151);
+}
+
+#minutosTimer {
+    width: 340px;
+    padding: 20px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background:#121a35;
+    text-align: center;
+    color: aliceblue;
+}
+
+#startTimer {
+    color: aliceblue;
+    font-size: 18px;
+
+}
+#blinkDot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background:aliceblue;
+    display: none;
+    margin-top: -15px;
+    animation: piscar 1s infinite;
+}
+
+@keyframes piscar {
+    0% { opacity: 1; }
+    50% { opacity: 0.2; }
+    100% { opacity: 1; }
+}
+
+#timerDisplay {
+    color: aliceblue;
+    font-size: 22px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+
+#cancelarTimer {
+    all: unset;
+    cursor: pointer;
+    display: none;
+    color: aliceblue;
+    margin-top: 100px;
+    
+}
